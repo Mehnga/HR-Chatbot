@@ -1,0 +1,11 @@
+# Basic packages for the HR chatbot
+langchain
+langchain-community
+faiss-cpu
+sentence-transformers
+pypdf
+transformers
+torch
+numpy
+accelerate
+streamlit
